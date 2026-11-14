@@ -3,7 +3,7 @@ first of all in the filters we have the following
  BookingStatus[
         Pending = 0,
         Confirmed = 1,
-        Finished = 2,
+        Finished = 2,            
         Cancelled = 3
  ]  
 okay for the plan for the booking we should just show them adn have the right filters in that page and we should be showing the status from them and all of the acionts for the please create a full plan so that we implment make sure the plan follow the current flow of the app it we have everything right is set 
